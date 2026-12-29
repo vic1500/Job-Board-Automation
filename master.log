@@ -8470,3 +8470,34 @@ Call log:
 2026-12-28 09:44:05,491 [INFO] ==============================================================
 2026-12-28 09:44:05,492 [INFO] Sending Logs to victordman15@gmail.com...
 2026-12-28 09:44:07,137 [INFO] Log Email sent to victordman15@gmail.com successfully!
+2026-12-29 09:27:34,940 [INFO] ==============================================================
+2026-12-29 09:27:34,940 [INFO] POSTDOC AGENT (AI-powered) — Daily run starting
+2026-12-29 09:27:34,940 [INFO] ==============================================================
+2026-12-29 09:27:34,941 [INFO] Loaded 1894 previously seen listing IDs
+2026-12-29 09:27:34,941 [INFO] Fetching mathjobs.org...
+2026-12-29 09:27:35,393 [INFO] 1 unseen listings from mathjobs.org
+2026-12-29 09:27:35,394 [INFO] Fetching mathhire.org...
+2026-12-29 09:27:43,998 [INFO] 1 unseen listings from mathhire.org
+2026-12-29 09:27:43,999 [INFO] Fetching academicpositions.com...
+2026-12-29 09:27:44,025 [WARNING] Failed to fetch https://academicpositions.com/find-jobs?search=numerical+analysis&positions[0]=post-doc&positions[1]=associate-professor&positions[2]=lecturersenior-lecturer&positions[3]=researcher&positions[4]=research-assistant&positions[5]=professor - Status Code: 403
+2026-12-29 09:27:44,056 [WARNING] Failed to fetch https://academicpositions.com/find-jobs?search=computational+mathematics&positions[0]=post-doc&positions[1]=associate-professor&positions[2]=lecturersenior-lecturer&positions[3]=researcher&positions[4]=research-assistant&positions[5]=professor - Status Code: 403
+2026-12-29 09:27:44,084 [WARNING] Failed to fetch https://academicpositions.com/find-jobs?search=applied+mathematics&positions[0]=post-doc&positions[1]=associate-professor&positions[2]=lecturersenior-lecturer&positions[3]=researcher&positions[4]=research-assistant&positions[5]=professor - Status Code: 403
+2026-12-29 09:27:44,114 [WARNING] Failed to fetch https://academicpositions.com/find-jobs?search=scientific+computing&positions[0]=post-doc&positions[1]=associate-professor&positions[2]=lecturersenior-lecturer&positions[3]=researcher&positions[4]=research-assistant&positions[5]=professor - Status Code: 403
+2026-12-29 09:27:44,146 [WARNING] Failed to fetch https://academicpositions.com/find-jobs?search=numerical+methods&positions[0]=post-doc&positions[1]=associate-professor&positions[2]=lecturersenior-lecturer&positions[3]=researcher&positions[4]=research-assistant&positions[5]=professor - Status Code: 403
+2026-12-29 09:27:44,146 [INFO]   0 unseen listings from academicpositions.com
+2026-12-29 09:27:44,146 [INFO] Fetching academicpositions.com using Playwright...
+2026-12-29 09:28:00,326 [INFO]   0 unseen listings from academicpositions.com
+2026-12-29 09:28:00,326 [INFO] Total unseen before AI validation: 2
+2026-12-29 09:28:00,342 [INFO] AI validation: 2 listings across 1 batch(es)
+2026-12-29 09:28:00,342 [INFO]   Batch 1/1 — 2 listings...
+2026-12-29 09:28:00,870 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 09:28:00,874 [INFO] AI done: 1/2 relevant (1 API call)
+2026-12-29 09:28:00,875 [INFO] Sending digest to ['victordman15@gmail.com', ' grace.akinlabi@gmail.com']...
+2026-12-29 09:28:03,635 [INFO] Email sent to victordman15@gmail.com successfully!
+2026-12-29 09:28:03,635 [INFO] Sending digest to ['victordman15@gmail.com', ' grace.akinlabi@gmail.com']...
+2026-12-29 09:28:04,424 [INFO] Email sent to  grace.akinlabi@gmail.com successfully!
+2026-12-29 09:28:04,424 [INFO] ==============================================================
+2026-12-29 09:28:04,424 [INFO] Done. 1/2 listings relevant. 1 Groq API call(s) used.
+2026-12-29 09:28:04,424 [INFO] ==============================================================
+2026-12-29 09:28:04,425 [INFO] Sending Logs to victordman15@gmail.com...
+2026-12-29 09:28:06,122 [INFO] Log Email sent to victordman15@gmail.com successfully!
